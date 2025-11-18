@@ -1,0 +1,6 @@
+flask
+flask-cors
+pyshark
+pandas
+openpyxl
+scikit-learn
